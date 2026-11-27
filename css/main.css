@@ -3233,3 +3233,55 @@ body.absolute_header .breadcrumb_area {
 }
 
 /* END: Modal CSS */
+
+/* ===== Botón traductor ===== */
+.header-lang-li {
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+}
+
+.translate-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 16px;
+    margin-left: 20px;
+    border: 2px solid #a855f7;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.translate-btn:hover {
+    background: #a855f7;
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+.translate-btn i { font-size: 16px; }
+
+/* En el header blanco (sticky) el texto debe ser oscuro */
+.header-2 .translate-btn { color: #1a1a1a; }
+.header-2 .translate-btn:hover { color: #fff !important; }
+
+/* ===== Ocultar la barra y tooltips de Google Translate ===== */
+body { top: 0 !important; }
+.skiptranslate iframe,
+.goog-te-banner-frame,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-te-menu-value span:nth-of-type(2),
+.goog-te-gadget-icon {
+    display: none !important;
+}
+.goog-text-highlight {
+    background: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+#google_translate_element { display: none !important; }

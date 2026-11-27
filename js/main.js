@@ -50,8 +50,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 
 	$(document).ready(function ($) {
 		/*------------------------------------------------------
-  	/  Sticky Header
-  	/------------------------------------------------------*/
+		/  Sticky Header
+		/------------------------------------------------------*/
 		var lastScrollTop = 0;
 		$(window).scroll(function () {
 			var scroll = $(window).scrollTop();
@@ -72,8 +72,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/  Hamburger Menu
-  	/------------------------------------------------------*/
+		/  Hamburger Menu
+		/------------------------------------------------------*/
 		$(".menu-bar").on("click", function () {
 			$(".menu-bar").toggleClass("menu-bar-toggeled");
 			$(".header-menu").toggleClass("opened");
@@ -87,8 +87,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/  OnePage Active Class
-  	/------------------------------------------------------*/
+		/  OnePage Active Class
+		/------------------------------------------------------*/
 		$(".header-menu nav ul").onePageNav({
 			currentClass: "current-menu-ancestor",
 			changeHash: false,
@@ -96,8 +96,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/  Portfolio Filter
-  	/------------------------------------------------------*/
+		/  Portfolio Filter
+		/------------------------------------------------------*/
 		var $grid = $(".portfolio-box").isotope({
 			// options
 			masonry: {
@@ -118,8 +118,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/  Portfolio Gallery Carousel
-  	/------------------------------------------------------*/
+		/  Portfolio Gallery Carousel
+		/------------------------------------------------------*/
 		$(".portfolio_gallery.owl-carousel").owlCarousel({
 			items: 2,
 			loop: true,
@@ -152,8 +152,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/ Testimonial Carousel
-  	/------------------------------------------------------*/
+		/ Testimonial Carousel
+		/------------------------------------------------------*/
 		$(".testimonial-carousel.owl-carousel").owlCarousel({
 			loop: true,
 			margin: 30,
@@ -177,8 +177,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/ Post Gallery Carousel
-  	/------------------------------------------------------*/
+		/ Post Gallery Carousel
+		/------------------------------------------------------*/
 		$(".tj-post__gallery.owl-carousel").owlCarousel({
 			items: 1,
 			loop: true,
@@ -195,13 +195,13 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/  Nice Select
-  	/------------------------------------------------------*/
+		/  Nice Select
+		/------------------------------------------------------*/
 		$("select").niceSelect();
 
 		/*------------------------------------------------------
-  	/  ALL Popup
-  	/------------------------------------------------------*/
+		/  ALL Popup
+		/------------------------------------------------------*/
 		if ($(".popup_video").length > 0) {
 			$(`.popup_video`).lightcase({
 				transition: "elastic",
@@ -229,8 +229,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 
 	$(window).on("load", function () {
 		/*------------------------------------------------------
-  	/  WoW Js
-  	/------------------------------------------------------*/
+		/  WoW Js
+		/------------------------------------------------------*/
 		var wow = new WOW({
 			boxClass: "wow", // default
 			animateClass: "animated", // default
@@ -242,22 +242,22 @@ Description: Gerold - Personal Portfolio HTML5 Template
 
 
 		/*------------------------------------------------------
-  	/  conService
-  	/------------------------------------------------------*/
-		$(document).ready(function() {
+		/  conService
+		/------------------------------------------------------*/
+		$(document).ready(function () {
 			$('select.tj-nice-select').niceSelect();
 		});
 		/*------------------------------------------------------
-  	/  fin conService
-  	/------------------------------------------------------*/
+		/  fin conService
+		/------------------------------------------------------*/
 
 
 		/*------------------------------------------------------
 
 
 		/*------------------------------------------------------
-  	/  Services Hover BG
-  	/------------------------------------------------------*/
+		/  Services Hover BG
+		/------------------------------------------------------*/
 		function service_animation() {
 			var active_bg = $(".services-widget .active-bg");
 			var element = $(".services-widget .current");
@@ -292,8 +292,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		});
 
 		/*------------------------------------------------------
-  	/  Portfolio Filter BG Color
-  	/------------------------------------------------------*/
+		/  Portfolio Filter BG Color
+		/------------------------------------------------------*/
 		function filter_animation() {
 			var active_bg = $(".portfolio-filter .button-group .active-bg");
 			var element = $(".portfolio-filter .button-group .active");
@@ -320,8 +320,8 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		}
 
 		/*------------------------------------------------------
-  	/  Funfact
-  	/------------------------------------------------------*/
+		/  Funfact
+		/------------------------------------------------------*/
 		if ($(".odometer").length > 0) {
 			$(".odometer").appear(function () {
 				var odo = $(".odometer");
@@ -370,3 +370,54 @@ Description: Gerold - Personal Portfolio HTML5 Template
 		/* !contact form */
 	});
 })(jQuery);
+
+
+
+/* ====== Traductor EN/ES con Google Translate ====== */
+(function () {
+	// Detecta idioma actual desde la cookie googtrans
+	function getCurrentLang() {
+		var m = document.cookie.match(/googtrans=\/en\/(\w+)/);
+		return m ? m[1] : 'en';
+	}
+
+	// Cambia el texto del botón: si está en EN muestra "ES" (para cambiar a español) y viceversa
+	function updateLabel() {
+		var cur = getCurrentLang();
+		var label = document.getElementById('langLabel');
+		if (label) label.textContent = (cur === 'en') ? 'ES' : 'EN';
+	}
+
+	// Cambiar idioma
+	function toggleLang() {
+		var cur = getCurrentLang();
+		var next = (cur === 'en') ? 'es' : 'en';
+		var val = '/en/' + next;
+
+		// Se escribe la cookie con y sin dominio para cubrir localhost y producción
+		document.cookie = 'googtrans=' + val + ';path=/';
+		document.cookie = 'googtrans=' + val + ';path=/;domain=' + location.hostname;
+		location.reload();
+	}
+
+	// Asignar click a todos los botones traductores (por si hay más de uno)
+	document.querySelectorAll('.translate-btn').forEach(function (btn) {
+		btn.addEventListener('click', function (e) {
+			e.preventDefault();
+			toggleLang();
+		});
+	});
+
+	// Inicializar etiqueta
+	document.addEventListener('DOMContentLoaded', updateLabel);
+	updateLabel();
+})();
+
+/* ====== Init Google Translate ====== */
+function googleTranslateElementInit() {
+	new google.translate.TranslateElement({
+		pageLanguage: 'en',
+		includedLanguages: 'en,es',
+		autoDisplay: false
+	}, 'google_translate_element');
+}
