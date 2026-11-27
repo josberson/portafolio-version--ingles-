@@ -27,6 +27,7 @@
     <link rel="stylesheet" href="css/odometer-theme-default.css">
     <link rel="stylesheet" href="css/magnific-popup.css">
     <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/certificate.css">
     <link rel="stylesheet" href="css/light-mode.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="icons/bootstrap-icons.css">
@@ -215,6 +216,24 @@
             text-align: center;
             padding: 60px 20px;
             font-style: italic;
+        }
+
+        .gallery-section {
+            padding: 140px 0 80px;
+            min-height: 100vh;
+
+            /* Ruta de tu imagen */
+            background-image: url('certificados/imagenes/IMG.jpg');
+
+            /* Ajustes para que la imagen cubra todo */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+
+            /* Efecto de atenuación (capa oscura semitransparente sobre la imagen) */
+            background-color: rgba(13, 13, 13, 0.85);
+            background-blend-mode: overlay;
         }
     </style>
 </head>
@@ -624,7 +643,7 @@
                                 <p class="video-caption">Certificates</p>
                             </div>
                         </div>
-                                                <div class="col-lg-4 col-md-6">
+                        <div class="col-lg-4 col-md-6">
                             <div class="video-item">
                                 <video controls preload="metadata" poster="videos/imagenes/s34.png">
                                     <source src="videos/githud.mp4" type="video/mp4">
