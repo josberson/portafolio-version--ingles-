@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)https://themejunction.net/html/gerold/demo/index.html -->
+<html class="no-js" lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="description"
+        content="Jhoan Bernal - Full Stack Developer. Go, Python/Django, JavaScript/React, Electron. Disponible para trabajo remoto.">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+
+    <!-- Site Title -->
+    <title>Galeria - Jhoan Bernal</title>
+
+    <!-- Place favicon.ico in the root directory -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome-pro.min.css">
+    <link rel="stylesheet" href="css/flaticon_gerold.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/backToTop.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/odometer-theme-default.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/light-mode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.css">
+
+    <!-- ========== ESTILOS NUEVOS DE LA GALERÍA (NO AFECTAN TU CSS EXISTENTE) ========== -->
+    <style>
+        .gallery-section {
+            padding: 140px 0 80px;
+            min-height: 100vh;
+            background: #0d0d0d;
+        }
+
+        .gallery-tabs-wrap {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+
+        .gallery-tabs {
+            display: inline-flex;
+            gap: 6px;
+            background: #1a1a1a;
+            padding: 8px;
+            border-radius: 50px;
+            border: 1px solid #2a2a2a;
+        }
+
+        .gallery-tab {
+            border: none;
+            background: transparent;
+            color: #ccc;
+            padding: 12px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .gallery-tab:hover {
+            color: #a855f7;
+        }
+
+        .gallery-tab.active {
+            background: #a855f7;
+            color: #fff;
+            box-shadow: 0 5px 20px rgba(168, 85, 247, 0.4);
+        }
+
+        .gallery-tab-content {
+            display: none;
+            animation: fadeInGallery 0.4s ease;
+        }
+
+        .gallery-tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeInGallery {
+            from { opacity: 0; transform: translateY(10px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- Tarjeta de certificado --- */
+        .certificate-item {
+            position: relative;
+            display: block;
+            overflow: hidden;
+            border-radius: 14px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            text-decoration: none;
+        }
+
+        .certificate-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(168, 85, 247, 0.35);
+        }
+
+        .certificate-item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .certificate-item .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(168, 85, 247, 0.15) 0%, rgba(168, 85, 247, 0.85) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.35s ease;
+            color: #fff;
+            font-size: 2rem;
+        }
+
+        .certificate-item:hover .overlay {
+            opacity: 1;
+        }
+
+        .certificate-item .cert-label {
+            position: absolute;
+            left: 15px;
+            bottom: 15px;
+            right: 15px;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+            z-index: 2;
+            transition: opacity 0.3s;
+        }
+
+        .certificate-item:hover .cert-label {
+            opacity: 0;
+        }
+
+        /* --- NUEVO: Badge "PDF" en la esquina --- */
+        .pdf-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: #e63946;
+            color: #fff;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            z-index: 3;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+            letter-spacing: 0.5px;
+        }
+
+        .pdf-badge i { font-size: 13px; }
+
+        /* --- Tarjeta de video --- */
+        .video-item {
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+            background: #1a1a1a;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .video-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(168, 85, 247, 0.35);
+        }
+
+        .video-item video {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+            background: #000;
+        }
+
+        .video-item .video-caption {
+            padding: 14px 16px;
+            margin: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-top: 1px solid #2a2a2a;
+        }
+
+        .gallery-empty-msg {
+            color: #888;
+            text-align: center;
+            padding: 60px 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER START -->
+    <header class="tj-header-area header-absolute">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex flex-wrap align-items-center justify-content-between">
+
+                    <div class="logo-box">
+                        <a href="">
+                            <img src="images/logo.png" alt="">
+                        </a>
+                    </div>
+
+                    <div class="header-info-list d-none d-md-inline-block">
+                        <ul class="ul-reset">
+                            <li><a href="mailto:jhoan19634@gmail.com">jhoan19634@gmail.com</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="header-menu">
+                        <nav>
+                            <ul>
+                                <li><a href="https://josberson.github.io/portafolio-version--ingles-/">Quien soy</a></li>
+                                <li><a href="#services-section">Services</a></li>
+                                <li><a href="#works-section">Works</a></li>
+                                <li><a href="#resume-section">Resume</a></li>
+                                <li><a href="#skills-section">Skills</a></li>
+
+                                <li class="header-lang-li">
+                                    <a href="javascript:void(0)" id="translateToggle" class="translate-btn"
+                                        title="Translate">
+                                        <i class="bi bi-translate"></i>
+                                        <span id="langLabel">ES</span>
+                                    </a>
+                                </li>
+                                <div class="header-button">
+                                    <a href="#contact-section" class="btn tj-btn-primary">Contact</a>
+                                </div>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="menu-bar d-lg-none ml-auto">
+                        <button>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <header class="tj-header-area header-2 header-sticky sticky-out">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex flex-wrap align-items-center justify-content-between">
+
+                    <div class="logo-box">
+                        <a href="#">
+                            <img src="images/logo.png" alt="">
+                        </a>
+                    </div>
+
+                    <div class="header-info-list d-none d-md-inline-block">
+                        <ul class="ul-reset">
+                            <li><a href="mailto:jhoan19634@gmail.com">jhoan19634@gmail.com</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="header-menu">
+                        <style>
+                            .header-menu ul li a:hover {
+                                color: purple;
+                            }
+
+                            .header-menu a:hover {
+                                color: purple;
+                            }
+                        </style>
+                        <nav>
+                            <ul>
+                                <li class="current-menu-ancestor "><a href="#services-section">Services</a></li>
+                                <li><a href="#works-section">Works</a></li>
+                                <li><a href="#resume-section">Resume</a></li>
+                                <li><a href="#skills-section">Skills</a></li>
+                                <li class="header-lang-li">
+                                    <a href="javascript:void(0)" id="translateToggle2" class="translate-btn"
+                                        title="Translate">
+                                        <i class="bi bi-translate"></i>
+                                        <span class="langLabel">ES</span>
+                                    </a>
+                                </li>
+                                <div class="header-button">
+                                    <a href="#contact-section" class="btn tj-btn-primary">Contact</a>
+                                </div>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="menu-bar d-lg-none">
+                        <button>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HEADER END -->
+
+    <main class="site-content" id="content">
+        <!-- ============ GALLERY SECTION START ============ -->
+        <section class="gallery-section" id="gallery-section">
+            <div class="container">
+
+                <!-- Título -->
+                <div class="row">
+                    <div class="col-md-12 text-center" style="margin-bottom: 40px;">
+                        <span class="hero-sub-title">Mi Portafolio</span>
+                        <h2 class="section-title" style="margin: 12px 0 18px;">Galeria de Certificados y Videos</h2>
+                        <p class="lead" style="max-width: 720px; margin: 0 auto; opacity: 0.8;">
+                            Aqui encontraras mis certificados digitales y algunos videos cortos de mis proyectos
+                            y trabajos realizados.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tabs -->
+                <div class="gallery-tabs-wrap">
+                    <div class="gallery-tabs">
+                        <button class="gallery-tab active" data-target="certificados-tab">
+                            <i class="bi bi-award"></i> Certificados
+                        </button>
+                        <button class="gallery-tab" data-target="videos-tab">
+                            <i class="bi bi-camera-video"></i> Videos
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ====== TAB CERTIFICADOS ====== -->
+                <div id="certificados-tab" class="gallery-tab-content active">
+                    <div class="row g-4">
+
+                        <!-- ▼ Certificado en IMAGEN (lightbox) ▼ -->
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/APLICACIü0ê7N DE ESTRATEGIAS DE CIBERSEGURIDAD PARA LA VIDA COTIDIANA-1.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/EC-1.png"
+                                    alt="Certificado 1" loading="lazy">
+                                <span class="cert-label">Certificado 1</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        <!-- ▼ Certificado en PDF (abre en pestaña nueva, badge automático) ▼ -->
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/APLICACIü0ê7N DE SCRUM CON EL GESTOR DE PROYECTOS TAIGA-2.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/SGPT-2.png"
+                                    alt="Certificado 2 (PDF)" loading="lazy">
+                                <span class="cert-label">Certificado 2 (PDF)</span>
+                                <span class="overlay"><i class="bi bi-file-earmark-pdf"></i></span>
+                            </a>
+                        </div>
+
+                        <!-- ▼ Certificado en IMAGEN ▼ -->
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/APLICACIü0ê7N DE Tü0ç7CNICAS Y HERRAMIENTAS PARA LA GESTIü0ê7N DE LA SEGURIDAD INFORMü0å9TICA.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/THGSH-3.png"
+                                    alt="Certificado 3" loading="lazy">
+                                <span class="cert-label">Certificado 3</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/APLICACIü0ê7N PRü0å9CTICA DE LA METODOLOGü0ê1A SCRUM.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/PMS-4.png"
+                                    alt="Certificado 4" loading="lazy">
+                                <span class="cert-label">Certificado 4</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/CARACTERIZACIü0ê7N DE LOS PROCESOS DE LA INFORMü0å9TICA FORENSE.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/PIF-5.png"
+                                    alt="Certificado 5" loading="lazy">
+                                <span class="cert-label">Certificado 5</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/CONOCIENDO EL LENGUAJE DE PROGRAMACIü0ê7N PHP.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S6.png"
+                                    alt="Certificado 6" loading="lazy">
+                                <span class="cert-label">Certificado 6</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/CONOCIENDO EL LENGUAJE DE PROGRAMACIü0ê7N PHP.pdf.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S7.png"
+                                    alt="Certificado 7 loading="lazy">
+                                <span class="cert-label">Certificado 7</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/CONOCIENDO LOS FUNDAMENTOS LEGALES....pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S8.png"
+                                    alt="Certificado 8 loading="lazy">
+                                <span class="cert-label">Certificado 8</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/DETECCIü0ê7N DE VULNERABILIDADES EN SISTEMAS INFORMü0å9TICOS WEB.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S9.png"
+                                    alt="Certificado 9" loading="lazy">
+                                <span class="cert-label">Certificado 9</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS Bü0å9SICOS DE LA INFORMü0å9TICA FORENSE.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S10.png"
+                                    alt="Certificado 10" loading="lazy">
+                                <span class="cert-label">Certificado 10</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS DE LA ALFABETIZACIü0ê7N.pdf" class="certificate-item">  
+                                <img src="certificados/imagenes/S11.png"
+                                    alt="Certificado 11" loading="lazy">
+                                <span class="cert-label">Certificado 11</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS DEL LENGUAJE DE PROGRAMACIü0ê7N JAVA.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S12.png"
+                                    alt="Certificado 12" loading="lazy">
+                                <span class="cert-label">Certificado 12</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS DEL LENGUAJE JAVA.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S13.png"
+                                    alt="Certificado 13" loading="lazy">
+                                <span class="cert-label">Certificado 13</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS SOBRE POLü0ê1TICAS DE SEGURIDAD INFORMü0å9TICA.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S14.png"
+                                    alt="Certificado 14" loading="lazy">
+                                <span class="cert-label">Certificado 14</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA ARQUITECTURA ORIENTADA  A SERVICIOS (SOA).pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S15.png"
+                                    alt="Certificado 15" loading="lazy">
+                                <span class="cert-label">Certificado 15</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA FIRMA ELECTRü0ê7NICA Y EL CERO PAPEL.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S16.png"
+                                    alt="Certificado 16" loading="lazy">
+                                <span class="cert-label">Certificado 16</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+                                                                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA GESTIü0ê7N DE RIESGOS Y AMENAZAS EN LA SEGURIDAD INFORMü0å9TICA.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S17.png"
+                                    alt="Certificado 17" loading="lazy">
+                                <span class="cert-label">Certificado 17</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA INFRAESTRUCTURA DE CLAVE Pü0ë3BLICA.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S18.png"
+                                    alt="Certificado 18" loading="lazy">
+                                <span class="cert-label">Certificado 18</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA INGENIERü0ê1A DE SOFTWARE.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S19.png"
+                                    alt="Certificado 19" loading="lazy">
+                                <span class="cert-label">Certificado 19</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LOS FUNDAMENTOS DE LA CRIPTOGRAFü0ê1A.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S20.png"
+                                    alt="Certificado 20" loading="lazy">
+                                <span class="cert-label">Certificado 20</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A MAPAS INTERACTIVOS CON LEAFLET.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S21.png"
+                                    alt="Certificado 21" loading="lazy">
+                                <span class="cert-label">Certificado 21</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                                                <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N AL USO DE LIBREOFFICE WRITER.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S22.png"
+                                    alt="Certificado 22" loading="lazy">
+                                <span class="cert-label">Certificado 22</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/MANEJO DE LA ESTRUCTURA DE LARAVEL.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S23.png"
+                                    alt="Certificado 23" loading="lazy">
+                                <span class="cert-label">Certificado 23</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/PRINCIPIOS ESENCIALES DEL PENSAMIENTO.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S24.png"
+                                    alt="Certificado 24" loading="lazy">
+                                <span class="cert-label">Certificado 24</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        
+                                                                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/PROCESO PARA LA LIBERACIü0ê7N Y REGISTRO .pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S25.png"
+                                    alt="Certificado 25" loading="lazy">
+                                <span class="cert-label">Certificado 25</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        
+                                                                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/PROGRAMACIü0ê7N Bü0å9SICA CON PYTHON.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S26.png"
+                                    alt="Certificado 26" loading="lazy">
+                                <span class="cert-label">Certificado 26</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                                                                                                                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/USO DE GITLAB COMO REPOSITORIO.pdf" class="certificate-item"> 
+                                <img src="certificados/imagenes/S27.png"
+                                    alt="Certificado 27" loading="lazy">
+                                <span class="cert-label">Certificado 27</span>
+                                <span class="overlay"><i class="bi bi-zoom-in"></i></span>
+                            </a>
+                        </div>
+
+                        <!-- ▲▲▲ FIN - Puedes duplicar este bloque para agregar más ▲▲▲ -->
+
+                    </div>
+                </div>
+
+                <!-- ====== TAB VIDEOS ====== -->
+                <div id="videos-tab" class="gallery-tab-content">
+                    <div class="row g-4">
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="video-item">
+                                <video controls preload="metadata"
+                                    poster="videos/imagenes/S30.png">
+                                    <source src="videos/CV.mp4" type="video/mp4">
+                                    Tu navegador no soporta video HTML5.
+                                </video>
+                                <p class="video-caption">Video 1 - Descripcion</p>
+                            </div>
+                        </div>  
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="video-item">
+                                <video controls preload="metadata"
+                                    poster="videos/imagenes/S31.png">
+                                    <source src="videos/WEB.mp4" type="video/mp4">
+                                    Tu navegador no soporta video HTML5.
+                                </video>
+                                <p class="video-caption">Video 2 - Descripcion</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="video-item">
+                                <video controls preload="metadata"
+                                    poster="images/videos/poster-3.jpg">
+                                    <source src="images/videos/video-3.mp4" type="video/mp4">
+                                    Tu navegador no soporta video HTML5.
+                                </video>
+                                <p class="video-caption">Video 3 - Descripcion</p>
+                            </div>
+                        </div>
+                        <!-- ▲▲▲ FIN - Duplica este bloque para agregar más videos ▲▲▲ -->
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ============ GALLERY SECTION END ============ -->
+    </main>
+
+    <!-- FOOTER AREA START -->
+    <footer class="tj-footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="footer-logo-box">
+                        <a href="#"><img src="./index_files/logo.png" alt=""></a>
+                    </div>
+                    <div class="footer-menu">
+                        <nav>
+                            <ul>
+                                <li><a href="#services-section">Services</a></li>
+                                <li><a href="#works-section">Works</a></li>
+                                <li><a href="#resume-section">Resume</a></li>
+                                <li><a href="#skills-section">Skills</a></li>
+                                <li><a href="#contact-section">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="copy-text">
+                        <p>© 2024 All rights reserved by <a href="#" target="_blank">Jhoan bernal</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER AREA END -->
+
+
+    <!-- CSS here -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/nice-select.min.js"></script>
+    <script src="js/backToTop.js"></script>
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/appear.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/gsap.min.js"></script>
+    <script src="js/one-page-nav.js"></script>
+    <script src="js/lightcase.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/odometer.min.js"></script>
+    <script src="js/magnific-popup.js"></script>
+    <script src="js/validate.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- ========== Scripts de la GALERÍA (tabs + lightbox PDF/IMG) ========== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // --- Tabs ---
+            var tabs = document.querySelectorAll('.gallery-tab');
+            tabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    document.querySelectorAll('.gallery-tab').forEach(function (t) {
+                        t.classList.remove('active');
+                    });
+                    document.querySelectorAll('.gallery-tab-content').forEach(function (c) {
+                        c.classList.remove('active');
+                    });
+                    tab.classList.add('active');
+                    var target = document.getElementById(tab.dataset.target);
+                    if (target) target.classList.add('active');
+                });
+            });
+
+            // --- Lightbox inteligente: imágenes → lightbox, PDFs → pestaña nueva ---
+            if (window.jQuery && jQuery.fn.magnificPopup) {
+                jQuery('.certificate-item').each(function () {
+                    var $link = jQuery(this);
+                    var href  = $link.attr('href') || '';
+                    var isPdf = /\.pdf(\?|#|$)/i.test(href);
+
+                    if (isPdf) {
+                        // PDF: abrir en pestaña nueva
+                        $link.attr({ target: '_blank', rel: 'noopener' });
+
+                        // Añadir badge "PDF" si no existe ya
+                        if (!$link.find('.pdf-badge').length) {
+                            $link.append(
+                                '<span class="pdf-badge">' +
+                                '<i class="bi bi-file-earmark-pdf-fill"></i> PDF' +
+                                '</span>'
+                            );
+                        }
+                    } else {
+                        // Imagen: abrir en lightbox con galería
+                        $link.magnificPopup({
+                            type: 'image',
+                            gallery: { enabled: true },
+                            mainClass: 'mfp-fade',
+                            removalDelay: 200
+                        });
+                    }
+                });
+            }
+        });
+    </script>
+
+    <!-- ========== Traductor Google (no toca el HTML) ========== -->
+    <script>
+        (function () {
+            function getCurrentLang() {
+                var m = document.cookie.match(/googtrans=\/en\/(\w+)/);
+                return m ? m[1] : 'en';
+            }
+            function updateLabels() {
+                var cur = getCurrentLang();
+                var txt = (cur === 'en') ? 'ES' : 'EN';
+                document.querySelectorAll('#langLabel, .langLabel').forEach(function (el) {
+                    el.textContent = txt;
+                });
+            }
+            function toggleLang() {
+                var cur = getCurrentLang();
+                var next = (cur === 'en') ? 'es' : 'en';
+                var val = '/en/' + next;
+                document.cookie = 'googtrans=' + val + ';path=/';
+                document.cookie = 'googtrans=' + val + ';path=/;domain=' + location.hostname;
+                location.reload();
+            }
+            document.querySelectorAll('.translate-btn').forEach(function (btn) {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    toggleLang();
+                });
+            });
+            document.addEventListener('DOMContentLoaded', updateLabels);
+            updateLabels();
+        })();
+
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,es',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <div id="google_translate_element" style="display:none;"></div>
+</body>
+
+</html>
