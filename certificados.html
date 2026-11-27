@@ -88,8 +88,15 @@
         }
 
         @keyframes fadeInGallery {
-            from { opacity: 0; transform: translateY(10px); }
-            to   { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         /* --- Tarjeta de certificado --- */
@@ -168,7 +175,9 @@
             letter-spacing: 0.5px;
         }
 
-        .pdf-badge i { font-size: 13px; }
+        .pdf-badge i {
+            font-size: 13px;
+        }
 
         /* --- Tarjeta de video --- */
         .video-item {
@@ -223,23 +232,17 @@
                         </a>
                     </div>
 
-                    <div class="header-info-list d-none d-md-inline-block">
-                        <ul class="ul-reset">
-                            <li><a href="mailto:jhoan19634@gmail.com">jhoan19634@gmail.com</a></li>
-                        </ul>
-                    </div>
-
                     <div class="header-menu">
                         <nav>
                             <ul>
-                                <li><a href="https://josberson.github.io/portafolio-version--ingles-/">Quien soy</a></li>
-
                                 <li class="header-lang-li">
                                     <a href="javascript:void(0)" id="translateToggle" class="translate-btn"
                                         title="Translate">
                                         <i class="bi bi-translate"></i>
                                         <span id="langLabel">ES</span>
                                     </a>
+                                </li>
+                                <li><a href="https://josberson.github.io/portafolio-version--ingles-/">Quien soy</a>
                                 </li>
                                 <div class="header-button">
                                     <a href="#contact-section" class="btn tj-btn-primary">Contact</a>
@@ -272,13 +275,6 @@
                         </a>
                     </div>
 
-                    <div class="header-info-list d-none d-md-inline-block">
-                        <ul class="ul-reset">
-                            <li><a href="mailto:jhoan19634@gmail.com">jhoan19634@gmail.com</a></li>
-                        </ul>
-                    </div>
-
-
                     <div class="header-menu">
                         <style>
                             .header-menu ul li a:hover {
@@ -291,20 +287,20 @@
                         </style>
                         <nav>
                             <ul>
-                                <li class="current-menu-ancestor "><a href="#services-section">Services</a></li>
-                                <li><a href="#works-section">Works</a></li>
-                                <li><a href="#resume-section">Resume</a></li>
-                                <li><a href="#skills-section">Skills</a></li>
-                                <li class="header-lang-li">
-                                    <a href="javascript:void(0)" id="translateToggle2" class="translate-btn"
-                                        title="Translate">
-                                        <i class="bi bi-translate"></i>
-                                        <span class="langLabel">ES</span>
-                                    </a>
-                                </li>
-                                <div class="header-button">
-                                    <a href="#contact-section" class="btn tj-btn-primary">Contact</a>
-                                </div>
+                                <ul>
+                                    <li class="header-lang-li">
+                                        <a href="javascript:void(0)" id="translateToggle" class="translate-btn"
+                                            title="Translate">
+                                            <i class="bi bi-translate"></i>
+                                            <span id="langLabel">ES</span>
+                                        </a>
+                                    </li>
+                                    <li><a href="https://josberson.github.io/portafolio-version--ingles-/">Quien soy</a>
+                                    </li>
+                                    <div class="header-button">
+                                        <a href="#contact-section" class="btn tj-btn-primary">Contact</a>
+                                    </div>
+                                </ul>
                             </ul>
                         </nav>
                     </div>
@@ -335,7 +331,8 @@
                         <span class="hero-sub-title">My Portfolio</span>
                         <h2 class="section-title" style="margin: 12px 0 18px;">Gallery of Certificates and Videos</h2>
                         <p class="lead" style="max-width: 720px; margin: 0 auto; opacity: 0.8;">
-                            Here you will find my digital certificates and some short videos of my projects and completed work.
+                            Here you will find my digital certificates and some short videos of my projects and
+                            completed work.
                         </p>
                     </div>
                 </div>
@@ -358,9 +355,9 @@
 
                         <!-- ▼ Certificado en IMAGEN (lightbox) ▼ -->
                         <div class="col-lg-4 col-md-6">
-                            <a href="certificados/APLICACIü0ê7N DE ESTRATEGIAS DE CIBERSEGURIDAD PARA LA VIDA COTIDIANA-1.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/EC-1.png"
-                                    alt="Certificado 1" loading="lazy">
+                            <a href="certificados/APLICACIü0ê7N DE ESTRATEGIAS DE CIBERSEGURIDAD PARA LA VIDA COTIDIANA-1.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/EC-1.png" alt="Certificado 1" loading="lazy">
                                 <span class="cert-label">certificates 1</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
@@ -368,9 +365,9 @@
 
                         <!-- ▼ Certificado en PDF (abre en pestaña nueva, badge automático) ▼ -->
                         <div class="col-lg-4 col-md-6">
-                            <a href="certificados/APLICACIü0ê7N DE SCRUM CON EL GESTOR DE PROYECTOS TAIGA-2.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/SGPT-2.png"
-                                    alt="Certificado 2 (PDF)" loading="lazy">
+                            <a href="certificados/APLICACIü0ê7N DE SCRUM CON EL GESTOR DE PROYECTOS TAIGA-2.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/SGPT-2.png" alt="Certificado 2 (PDF)" loading="lazy">
                                 <span class="cert-label">Certificado 2 (PDF)</span>
                                 <span class="overlay"><i class="bi bi-file-earmark-pdf"></i></span>
                             </a>
@@ -378,219 +375,212 @@
 
                         <!-- ▼ Certificado en IMAGEN ▼ -->
                         <div class="col-lg-4 col-md-6">
-                            <a href="certificados/APLICACIü0ê7N DE Tü0ç7CNICAS Y HERRAMIENTAS PARA LA GESTIü0ê7N DE LA SEGURIDAD INFORMü0å9TICA.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/THGSH-3.png"
-                                    alt="Certificado 3" loading="lazy">
+                            <a href="certificados/APLICACIü0ê7N DE Tü0ç7CNICAS Y HERRAMIENTAS PARA LA GESTIü0ê7N DE LA SEGURIDAD INFORMü0å9TICA.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/THGSH-3.png" alt="Certificado 3" loading="lazy">
                                 <span class="cert-label">certificates 3</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <a href="certificados/APLICACIü0ê7N PRü0å9CTICA DE LA METODOLOGü0ê1A SCRUM.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/PMS-4.png"
-                                    alt="Certificado 4" loading="lazy">
+                            <a href="certificados/APLICACIü0ê7N PRü0å9CTICA DE LA METODOLOGü0ê1A SCRUM.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/PMS-4.png" alt="Certificado 4" loading="lazy">
                                 <span class="cert-label">certificates 4</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <a href="certificados/CARACTERIZACIü0ê7N DE LOS PROCESOS DE LA INFORMü0å9TICA FORENSE.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/PIF-5.png"
-                                    alt="Certificado 5" loading="lazy">
+                            <a href="certificados/CARACTERIZACIü0ê7N DE LOS PROCESOS DE LA INFORMü0å9TICA FORENSE.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/PIF-5.png" alt="Certificado 5" loading="lazy">
                                 <span class="cert-label">certificates 5</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <a href="certificados/CONOCIENDO EL LENGUAJE DE PROGRAMACIü0ê7N PHP.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/S6.png"
-                                    alt="Certificado 6" loading="lazy">
+                            <a href="certificados/CONOCIENDO EL LENGUAJE DE PROGRAMACIü0ê7N PHP.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S6.png" alt="Certificado 6" loading="lazy">
                                 <span class="cert-label">certificates 6</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/CONOCIENDO EL LENGUAJE DE PROGRAMACIü0ê7N PHP.pdf.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/S7.png"
-                                    alt="Certificado 7 loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/CONOCIENDO EL LENGUAJE DE PROGRAMACIü0ê7N PHP.pdf.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S7.png" alt="Certificado 7 loading=" lazy">
                                 <span class="cert-label">certificates 7</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                <div class="col-lg-4 col-md-6">
+                        <div class="col-lg-4 col-md-6">
                             <a href="certificados/CONOCIENDO LOS FUNDAMENTOS LEGALES....pdf" class="certificate-item">
-                                <img src="certificados/imagenes/S8.png"
-                                    alt="Certificado 8 loading="lazy">
+                                <img src="certificados/imagenes/S8.png" alt="Certificado 8 loading=" lazy">
                                 <span class="cert-label">certificates 8</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/DETECCIü0ê7N DE VULNERABILIDADES EN SISTEMAS INFORMü0å9TICOS WEB.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/S9.png"
-                                    alt="Certificado 9" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/DETECCIü0ê7N DE VULNERABILIDADES EN SISTEMAS INFORMü0å9TICOS WEB.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S9.png" alt="Certificado 9" loading="lazy">
                                 <span class="cert-label">certificates 9</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/FUNDAMENTOS Bü0å9SICOS DE LA INFORMü0å9TICA FORENSE.pdf" class="certificate-item">
-                                <img src="certificados/imagenes/S10.png"
-                                    alt="Certificado 10" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS Bü0å9SICOS DE LA INFORMü0å9TICA FORENSE.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S10.png" alt="Certificado 10" loading="lazy">
                                 <span class="cert-label">certificates 10</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/FUNDAMENTOS DE LA ALFABETIZACIü0ê7N.pdf" class="certificate-item">  
-                                <img src="certificados/imagenes/S11.png"
-                                    alt="Certificado 11" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS DE LA ALFABETIZACIü0ê7N.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S11.png" alt="Certificado 11" loading="lazy">
                                 <span class="cert-label">certificates 11</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/FUNDAMENTOS DEL LENGUAJE DE PROGRAMACIü0ê7N JAVA.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S12.png"
-                                    alt="Certificado 12" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS DEL LENGUAJE DE PROGRAMACIü0ê7N JAVA.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S12.png" alt="Certificado 12" loading="lazy">
                                 <span class="cert-label">certificates 12</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/FUNDAMENTOS DEL LENGUAJE JAVA.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S13.png"
-                                    alt="Certificado 13" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS DEL LENGUAJE JAVA.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S13.png" alt="Certificado 13" loading="lazy">
                                 <span class="cert-label">certificates 13</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/FUNDAMENTOS SOBRE POLü0ê1TICAS DE SEGURIDAD INFORMü0å9TICA.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S14.png"
-                                    alt="Certificado 14" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/FUNDAMENTOS SOBRE POLü0ê1TICAS DE SEGURIDAD INFORMü0å9TICA.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S14.png" alt="Certificado 14" loading="lazy">
                                 <span class="cert-label">certificates 14</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A LA ARQUITECTURA ORIENTADA  A SERVICIOS (SOA).pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S15.png"
-                                    alt="Certificado 15" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA ARQUITECTURA ORIENTADA  A SERVICIOS (SOA).pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S15.png" alt="Certificado 15" loading="lazy">
                                 <span class="cert-label">certificates 15</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A LA FIRMA ELECTRü0ê7NICA Y EL CERO PAPEL.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S16.png"
-                                    alt="Certificado 16" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA FIRMA ELECTRü0ê7NICA Y EL CERO PAPEL.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S16.png" alt="Certificado 16" loading="lazy">
                                 <span class="cert-label">certificates 16</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
-                                                                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A LA GESTIü0ê7N DE RIESGOS Y AMENAZAS EN LA SEGURIDAD INFORMü0å9TICA.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S17.png"
-                                    alt="Certificado 17" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA GESTIü0ê7N DE RIESGOS Y AMENAZAS EN LA SEGURIDAD INFORMü0å9TICA.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S17.png" alt="Certificado 17" loading="lazy">
                                 <span class="cert-label">certificates 17</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A LA INFRAESTRUCTURA DE CLAVE Pü0ë3BLICA.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S18.png"
-                                    alt="Certificado 18" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA INFRAESTRUCTURA DE CLAVE Pü0ë3BLICA.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S18.png" alt="Certificado 18" loading="lazy">
                                 <span class="cert-label">certificates 18</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A LA INGENIERü0ê1A DE SOFTWARE.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S19.png"
-                                    alt="Certificado 19" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LA INGENIERü0ê1A DE SOFTWARE.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S19.png" alt="Certificado 19" loading="lazy">
                                 <span class="cert-label">Certificado 19</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A LOS FUNDAMENTOS DE LA CRIPTOGRAFü0ê1A.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S20.png"
-                                    alt="Certificado 20" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A LOS FUNDAMENTOS DE LA CRIPTOGRAFü0ê1A.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S20.png" alt="Certificado 20" loading="lazy">
                                 <span class="cert-label">certificates 20</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N A MAPAS INTERACTIVOS CON LEAFLET.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S21.png"
-                                    alt="Certificado 21" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N A MAPAS INTERACTIVOS CON LEAFLET.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S21.png" alt="Certificado 21" loading="lazy">
                                 <span class="cert-label">certificates 21</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                                                <div class="col-lg-4 col-md-6">
-                            <a href="certificados/INTRODUCCIü0ê7N AL USO DE LIBREOFFICE WRITER.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S22.png"
-                                    alt="Certificado 22" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/INTRODUCCIü0ê7N AL USO DE LIBREOFFICE WRITER.pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S22.png" alt="Certificado 22" loading="lazy">
                                 <span class="cert-label">certificates 22</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/MANEJO DE LA ESTRUCTURA DE LARAVEL.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S23.png"
-                                    alt="Certificado 23" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/MANEJO DE LA ESTRUCTURA DE LARAVEL.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S23.png" alt="Certificado 23" loading="lazy">
                                 <span class="cert-label">certificates 23</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/PRINCIPIOS ESENCIALES DEL PENSAMIENTO.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S24.png"
-                                    alt="Certificado 24" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/PRINCIPIOS ESENCIALES DEL PENSAMIENTO.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S24.png" alt="Certificado 24" loading="lazy">
                                 <span class="cert-label">certificates 24</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                        
-                                                                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/PROCESO PARA LA LIBERACIü0ê7N Y REGISTRO .pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S25.png"
-                                    alt="Certificado 25" loading="lazy">
+
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/PROCESO PARA LA LIBERACIü0ê7N Y REGISTRO .pdf"
+                                class="certificate-item">
+                                <img src="certificados/imagenes/S25.png" alt="Certificado 25" loading="lazy">
                                 <span class="cert-label">certificates 25</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                        
-                                                                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/PROGRAMACIü0ê7N Bü0å9SICA CON PYTHON.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S26.png"
-                                    alt="Certificado 26" loading="lazy">
+
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/PROGRAMACIü0ê7N Bü0å9SICA CON PYTHON.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S26.png" alt="Certificado 26" loading="lazy">
                                 <span class="cert-label">certificates 26</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
                         </div>
 
-                                                                                                                        <div class="col-lg-4 col-md-6">
-                            <a href="certificados/USO DE GITLAB COMO REPOSITORIO.pdf" class="certificate-item"> 
-                                <img src="certificados/imagenes/S27.png"
-                                    alt="Certificado 27" loading="lazy">
+                        <div class="col-lg-4 col-md-6">
+                            <a href="certificados/USO DE GITLAB COMO REPOSITORIO.pdf" class="certificate-item">
+                                <img src="certificados/imagenes/S27.png" alt="Certificado 27" loading="lazy">
                                 <span class="cert-label">certificates 27</span>
                                 <span class="overlay"><i class="bi bi-zoom-in"></i></span>
                             </a>
@@ -607,19 +597,17 @@
 
                         <div class="col-lg-4 col-md-6">
                             <div class="video-item">
-                                <video controls preload="metadata"
-                                    poster="videos/imagenes/S30.png">
+                                <video controls preload="metadata" poster="videos/imagenes/S30.png">
                                     <source src="videos/CV.mp4" type="video/mp4">
                                     Tu navegador no soporta video HTML5.
                                 </video>
                                 <p class="video-caption">MI CV </p>
                             </div>
-                        </div>  
+                        </div>
 
                         <div class="col-lg-4 col-md-6">
                             <div class="video-item">
-                                <video controls preload="metadata"
-                                    poster="videos/imagenes/S31.png">
+                                <video controls preload="metadata" poster="videos/imagenes/S31.png">
                                     <source src="videos/WEB.mp4" type="video/mp4">
                                     Tu navegador no soporta video HTML5.
                                 </video>
@@ -629,8 +617,7 @@
 
                         <div class="col-lg-4 col-md-6">
                             <div class="video-item">
-                                <video controls preload="metadata"
-                                    poster="images/videos/poster-3.jpg">
+                                <video controls preload="metadata" poster="images/videos/poster-3.jpg">
                                     <source src="images/videos/video-3.mp4" type="video/mp4">
                                     Tu navegador no soporta video HTML5.
                                 </video>
@@ -647,6 +634,117 @@
         <!-- ============ GALLERY SECTION END ============ -->
     </main>
 
+    <!-- CONTACT SECTION START -->
+    <section class="contact-section" id="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-7 order-2 order-md-1">
+                    <div class="contact-form-box wow fadeInLeft" data-wow-delay=".3s"
+                        style="visibility: hidden; animation-delay: 0.3s; animation-name: none;">
+                        <div class="section-header">
+                            <h2 class="section-title">Let’s work together!</h2>
+                            <p>I design and code beautifully simple things and i love what i do. Just simple like
+                                that!
+                            </p>
+                        </div>
+
+                        <div class="tj-contact-form"> <!-- 
+                                    <form id="contact-form" novalidate="novalidate">
+                                        <div class="row gx-3">
+                                            <div class="col-sm-6">
+                                                <div class="form_group">
+                                                    <input type="text" name="conName" id="conName" placeholder="First name" autocomplete="off">
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="form_group">
+                                                    <input type="text" name="conLName" id="conLName" placeholder="Last name" autocomplete="off">
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="form_group">
+                                                    <input type="email" name="conEmail" id="conEmail" placeholder="Email address" autocomplete="off">
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="form_group">
+                                                    <input type="tel" name="conPhone" id="conPhone" placeholder="Phone number" autocomplete="off">
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="form_group">
+                                                    <select name="conService" id="conService" class="tj-nice-select">
+                                                        <option value="" selected="" disabled="">Choose Service</option>
+                                                        <option value="db">Data Base Admin</option>
+                                                        <option value="web">App Web Design</option>
+                                                        <option value="uxui">UI/UX Design</option>
+                                                        <option value="app">App Design</option>
+                                                        <option value="sa">Systems Auditing</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <div class="form_group">
+                                                    <textarea name="conMessage" id="conMessage" placeholder="Message"></textarea>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="form_btn">
+                                                    <button type="submit" class="btn tj-btn-primary">Send Message</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>-->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 offset-lg-1 col-md-5  d-flex flex-wrap align-items-center  order-1 order-md-2">
+                    <div class="contact-info-list">
+                        <ul class="ul-reset">
+                            <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                data-wow-delay=".4s"
+                                style="visibility: hidden; animation-delay: 0.4s; animation-name: none;">
+                                <div class="icon-box">
+                                    <i class="bi bi-telephone"></i>
+                                </div>
+                                <div class="text-box">
+                                    <p>Phone</p>
+                                    <a href="tel:012-551.10.41">0212-551.10.41 / 0412-388.14.34</a>
+                                </div>
+                            </li>
+                            <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                data-wow-delay=".5s"
+                                style="visibility: hidden; animation-delay: 0.5s; animation-name: none;">
+                                <div class="icon-box">
+                                    <i class="bi bi-google"></i>
+                                </div>
+                                <div class="text-box">
+                                    <p>Email</p>
+                                    <a href="mailto:mail@mail.com">jhoan19634@gmail.com
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                data-wow-delay=".6s"
+                                style="visibility: hidden; animation-delay: 0.6s; animation-name: none;">
+                                <div class="icon-box">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div class="text-box">
+                                    <p>Address</p>
+                                    <a href="##">F5V3+RQ2, Avenida Santa Ana, Caracas 1060, Miranda</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT SECTION END -->
+
     <!-- FOOTER AREA START -->
     <footer class="tj-footer-area">
         <div class="container">
@@ -658,11 +756,9 @@
                     <div class="footer-menu">
                         <nav>
                             <ul>
-                                <li><a href="#services-section">Services</a></li>
-                                <li><a href="#works-section">Works</a></li>
-                                <li><a href="#resume-section">Resume</a></li>
-                                <li><a href="#skills-section">Skills</a></li>
-                                <li><a href="#contact-section">Contact</a></li>
+                                <li><a href="https://josberson.github.io/portafolio-version--ingles-/">Quien soy</a>
+                                </li>
+
                             </ul>
                         </nav>
                     </div>
@@ -717,7 +813,7 @@
             if (window.jQuery && jQuery.fn.magnificPopup) {
                 jQuery('.certificate-item').each(function () {
                     var $link = jQuery(this);
-                    var href  = $link.attr('href') || '';
+                    var href = $link.attr('href') || '';
                     var isPdf = /\.pdf(\?|#|$)/i.test(href);
 
                     if (isPdf) {
